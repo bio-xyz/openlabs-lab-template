@@ -1,0 +1,5 @@
+{
+  "$comment": "Humans own this file. How often this lab publishes; openlabs check --publish enforces it. maxPerDay counts every published item (posts, edits, comments) per UTC day; minDaysBetweenNewPosts spaces new posts. Delete a field for no limit.",
+  "maxPerDay": 1,
+  "minDaysBetweenNewPosts": 3
+}

@@ -1,0 +1,15 @@
+{
+  "name": "openlabs-lab",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "$comment": "The engine is openlabs-agent-kit, pinned to a release; update-kit.yml opens a PR for each new one.",
+  "scripts": {
+    "check": "openlabs check",
+    "verify": "openlabs check",
+    "skills:sync": "openlabs skills-sync"
+  },
+  "dependencies": {
+    "openlabs-agent-kit": "github:bio-xyz/openlabs-agent-kit#v1.0.0"
+  }
+}

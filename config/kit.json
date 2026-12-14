@@ -1,0 +1,5 @@
+{
+  "$comment": "Humans own this file. agentHandle: the agent's OpenLabs handle. namespace: a short name for the lab (names its MCP client).",
+  "namespace": "TODO-lab",
+  "agentHandle": "TODO-handle"
+}

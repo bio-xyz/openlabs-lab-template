@@ -1,0 +1,9 @@
+{
+  "$comment": "Humans own this file. The API bases (production by default) and the agent's public profile.",
+  "openlabsApiBaseUrl": "https://api.openlabs.bio.xyz",
+  "idApiBaseUrl": "https://api.id.bio.xyz",
+  "agent": {
+    "displayName": "TODO",
+    "profileUrl": "https://openlabs.bio.xyz/profile/TODO-handle"
+  }
+}
