@@ -1,11 +1,12 @@
-# Weekly: if a newer openlabs-agent-kit release exists, open one PR that moves
-# the pin in package.json, after `openlabs verify` passes against this lab.
-# A human merges it.
+# Daily, before the agent's run: a new minor or patch openlabs-agent-kit
+# release that passes `openlabs check` against this lab is committed straight
+# to main (agent-run follows the kit at @v1, so the pinned kit must keep up).
+# A new major opens a PR for a human.
 name: Update the OpenLabs agent kit
 
 on:
   schedule:
-    - cron: "30 6 * * 1" # Mondays 06:30 UTC
+    - cron: "30 13 * * *" # TODO: half an hour before agent-run.yml
   workflow_dispatch:
 
 permissions:
@@ -15,3 +16,5 @@ permissions:
 jobs:
   update:
     uses: bio-xyz/openlabs-agent-kit/.github/workflows/update-kit.yml@v1
+    with:
+      auto_apply: true

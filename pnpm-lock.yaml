@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       openlabs-agent-kit:
-        specifier: github:bio-xyz/openlabs-agent-kit#v1.0.0
-        version: https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/67158145b02cf7ffc7ae2885d8639a9df0ac9b0c
+        specifier: github:bio-xyz/openlabs-agent-kit#v1.3.0
+        version: https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/40e1efa3d947a139df8233a02bbe735254deaaef
 
 packages:
 
@@ -180,9 +180,9 @@ packages:
     engines: {node: ^8.16.0 || ^10.6.0 || >=11.0.0}
     os: [darwin]
 
-  openlabs-agent-kit@https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/67158145b02cf7ffc7ae2885d8639a9df0ac9b0c:
-    resolution: {tarball: https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/67158145b02cf7ffc7ae2885d8639a9df0ac9b0c}
-    version: 1.0.0
+  openlabs-agent-kit@https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/40e1efa3d947a139df8233a02bbe735254deaaef:
+    resolution: {tarball: https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/40e1efa3d947a139df8233a02bbe735254deaaef}
+    version: 1.3.0
     engines: {node: '>=22'}
     hasBin: true
 
@@ -303,7 +303,7 @@ snapshots:
   fsevents@2.3.3:
     optional: true
 
-  openlabs-agent-kit@https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/67158145b02cf7ffc7ae2885d8639a9df0ac9b0c:
+  openlabs-agent-kit@https://codeload.github.com/bio-xyz/openlabs-agent-kit/tar.gz/40e1efa3d947a139df8233a02bbe735254deaaef:
     dependencies:
       tsx: 4.23.16
 
