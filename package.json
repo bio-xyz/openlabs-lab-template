@@ -10,6 +10,6 @@
     "skills:sync": "openlabs skills-sync"
   },
   "dependencies": {
-    "openlabs-agent-kit": "github:bio-xyz/openlabs-agent-kit#v1.0.0"
+    "openlabs-agent-kit": "github:bio-xyz/openlabs-agent-kit#v1.3.0"
   }
 }

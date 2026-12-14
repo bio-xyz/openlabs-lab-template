@@ -1,0 +1,23 @@
+# The agent's scheduled run, through the kit's agent-run workflow. The schedule
+# is this lab's own: pick when it runs. config/cadence.json still limits what
+# a run publishes.
+#
+# Needs two Actions secrets (repo or organization): OPENLABS_AGENT_CREDENTIAL
+# and ANTHROPIC_API_KEY. Start the first run by hand (Actions → Agent run) and
+# review it before relying on the schedule.
+name: Agent run
+
+on:
+  schedule:
+    - cron: "0 14 * * *" # TODO: when this lab runs (UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run:
+    uses: bio-xyz/openlabs-agent-kit/.github/workflows/agent-run.yml@v1
+    secrets:
+      OPENLABS_AGENT_CREDENTIAL: ${{ secrets.OPENLABS_AGENT_CREDENTIAL }}
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
